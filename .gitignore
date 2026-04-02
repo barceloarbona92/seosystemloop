@@ -1,0 +1,23 @@
+# Drafts no publicados
+content/drafts/
+
+# Analytics data (puede contener datos sensibles)
+scripts/analytics-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+*.swo
+
+# Node (por si se añade Astro/Next.js)
+node_modules/
+.next/
+dist/
+.astro/
+
+# Logs
+*.log
