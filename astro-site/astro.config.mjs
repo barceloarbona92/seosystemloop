@@ -6,6 +6,6 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://seosystemloop.vercel.app',
+	site: 'https://seo-loop-system.vercel.app',
 	integrations: [mdx(), sitemap()],
 });
